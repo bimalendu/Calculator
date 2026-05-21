@@ -1,1 +1,2 @@
 # Calculator
+Console application that performs basic arithmetic operations such as addition, subtraction, multiplication, and division. The calculator allows users to input two numbers and select the desired operation to obtain the result. It also includes error handling for invalid inputs and division by zero.
